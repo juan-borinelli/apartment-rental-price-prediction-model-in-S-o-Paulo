@@ -1,0 +1,16 @@
+[project]
+name = "ml-rent-sp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "nbformat>=5.11.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "plotly-express>=0.4.1",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
